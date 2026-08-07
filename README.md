@@ -196,3 +196,5 @@ The binary is at `target/release/chronocode`.
 ## License
 
 MIT
+
+Made with Inspect.
